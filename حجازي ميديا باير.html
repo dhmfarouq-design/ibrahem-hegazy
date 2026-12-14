@@ -1,0 +1,338 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>حجازي ميديا باير</title>
+<meta name="claude:search" content="موقع شخصي بالعربية لحجازي، ميديا باير. يعرض خدمات إدارة الإعلانات على ميتا وجوجل وتيك توك وسناب شات، وإعداد التتبع والبيكسل، وتقارير الأداء، وطريقة العمل وأسئلة شائعة وزر تواصل عبر واتساب. شبيه بصفحة فريلانسر أو بورتفوليو لخدمات الإعلانات المدفوعة.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;600;700&display=swap">
+<style>
+/* Layout: صفحة شخصية؛ هيرو باسم كبير + لوحة نتائج توضيحية، ثم الخدمات، المقاييس، طريقة الشغل، أسئلة، تواصل */
+:root{
+  --bg:#EEF2F8; --surface:#FFFFFF; --fg:#0A1B33; --muted:#4F6080; --line:#D3DCEA;
+  --accent:#1F4BFF; --accent-fg:#FFFFFF; --soft:#E0E7FF; --link:#1A3FD6;
+  --signal:#FF5A36; --ink:#0A1B33; --ink-fg:#EAF0FF; --ink-muted:#9DB0D6; --ink-line:#22385E;
+  --display:"Readex Pro","IBM Plex Sans Arabic",Tahoma,sans-serif;
+  --text:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#08111F; --surface:#0F1C31; --fg:#E8EEFB; --muted:#9DB0D6; --line:#213556;
+    --accent:#6C8CFF; --accent-fg:#08111F; --soft:#17284A; --link:#8FA8FF;
+    --signal:#FF7A5C; --ink:#050B15; --ink-fg:#E8EEFB; --ink-muted:#8FA3CC; --ink-line:#1B2D4C; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#08111F; --surface:#0F1C31; --fg:#E8EEFB; --muted:#9DB0D6; --line:#213556;
+  --accent:#6C8CFF; --accent-fg:#08111F; --soft:#17284A; --link:#8FA8FF;
+  --signal:#FF7A5C; --ink:#050B15; --ink-fg:#E8EEFB; --ink-muted:#8FA3CC; --ink-line:#1B2D4C; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--text);font-size:16px;line-height:1.75;direction:rtl;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);line-height:1.25;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1140px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:72px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--link);margin-bottom:12px}
+.sec-title{font-size:clamp(26px,4vw,40px);font-weight:700;max-width:22ch}
+.sec-sub{color:var(--muted);max-width:56ch;margin-top:14px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:19px}
+.mono{width:40px;height:40px;border-radius:8px;background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;font-size:17px;letter-spacing:.02em;flex:none}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-size:15px;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--fg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:var(--accent-fg);font-family:var(--display);font-weight:600;font-size:15px;padding:12px 22px;border-radius:8px;text-decoration:none;border:1px solid var(--accent);cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--fg);filter:none}
+.bar .btn{padding:9px 18px}
+
+.hero{padding-block:56px 64px}
+.hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.role{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--link);font-weight:600;font-size:14px;padding:5px 14px;border-radius:99px}
+.role i{width:8px;height:8px;border-radius:50%;background:var(--signal)}
+.hero h1{font-size:clamp(38px,7vw,76px);font-weight:700;letter-spacing:-.01em;margin-top:18px}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{margin-top:20px;font-size:18px;color:var(--muted);max-width:50ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.plats{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px;padding:0;list-style:none}
+.plats li{border:1px solid var(--line);background:var(--surface);padding:5px 14px;border-radius:99px;font-size:14px;color:var(--muted)}
+
+.panel{background:var(--ink);color:var(--ink-fg);border-radius:14px;padding:22px;min-width:0}
+.panel-h{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--ink-muted)}
+.panel-h b{color:var(--ink-fg);font-family:var(--display);font-weight:600;font-size:15px}
+.tagx{border:1px solid var(--ink-line);border-radius:99px;padding:2px 10px;font-size:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.kpi{border:1px solid var(--ink-line);border-radius:8px;padding:10px 12px;min-width:0}
+.kpi span{display:block;font-size:12px;color:var(--ink-muted)}
+.kpi b{display:block;font-family:var(--display);font-size:22px;font-weight:600;direction:ltr;text-align:right;font-variant-numeric:tabular-nums}
+.chart{margin-top:18px;display:flex;align-items:flex-end;gap:7px;height:130px;direction:ltr;border-bottom:1px solid var(--ink-line)}
+.chart i{flex:1;background:var(--accent);border-radius:3px 3px 0 0;opacity:.85}
+.chart i:nth-child(n+8){background:var(--signal);opacity:1}
+.panel-f{display:flex;justify-content:space-between;gap:10px;margin-top:10px;font-size:12px;color:var(--ink-muted)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:40px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:26px 24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.svc:hover{border-color:var(--accent)}
+.ico{width:44px;height:44px;border-radius:8px;background:var(--soft);color:var(--link);display:grid;place-items:center}
+.ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:19px;font-weight:600}
+.svc p{color:var(--muted);font-size:15px}
+
+.dark{background:var(--ink);color:var(--ink-fg)}
+.dark .eyebrow{color:var(--ink-muted)}
+.dark .sec-sub{color:var(--ink-muted)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:40px;border:1px solid var(--ink-line);border-radius:10px}
+.met{padding:24px;border-inline-start:1px solid var(--ink-line);min-width:0}
+.met:first-child{border-inline-start:0}
+.met b{font-family:var(--display);font-size:30px;font-weight:700;display:block;direction:ltr;text-align:right;color:var(--signal);line-height:1.3}
+.met h3{font-size:17px;font-weight:600;margin-top:4px}
+.met p{color:var(--ink-muted);font-size:14px;margin-top:6px}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:40px;counter-reset:s}
+.step{padding:6px 24px 6px 20px;border-inline-start:1px solid var(--line);counter-increment:s;min-width:0}
+.step:first-child{border-inline-start:0;padding-inline-start:0}
+.step::before{content:counter(s,decimal);display:block;font-family:var(--display);font-weight:700;font-size:44px;line-height:1.2;color:var(--accent);margin-bottom:8px}
+.step h3{font-size:19px;font-weight:600;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15px}
+
+.faq{max-width:780px;margin-top:32px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-family:var(--display);font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--link);flex:none}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);margin-top:10px;max-width:62ch}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact h2{font-size:clamp(28px,4.5vw,46px);font-weight:700}
+.contact .lead{margin-top:14px;max-width:44ch;color:var(--ink-muted)}
+.contact .info{margin-top:22px;color:var(--ink-muted)}
+form{background:var(--surface);color:var(--fg);padding:26px;border-radius:12px;display:grid;gap:14px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:11px 12px;width:100%;min-width:0}
+textarea{min-height:96px;resize:vertical}
+form .btn{width:100%}
+.result{display:none;font-size:14px;color:var(--muted)}
+.result.on{display:block}
+.result a{color:var(--link);font-weight:600}
+footer{padding-block:26px;color:var(--muted);font-size:14px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+@media (max-width:860px){
+  nav{display:none}
+  .hero-grid,.contact-grid{grid-template-columns:1fr;gap:32px}
+  section{padding-block:56px}
+  .step,.met{border-inline-start:0;padding-inline:0;border-top:1px solid var(--line);padding-top:18px}
+  .met{padding:20px;border-top:1px solid var(--ink-line)}
+  .step:first-child{border-top:0;padding-top:6px}
+  .met:first-child{border-top:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+
+<div dir="rtl" lang="ar">
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mono" aria-hidden="true">ح</span><span>حجازي</span></a>
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#services">الخدمات</a>
+      <a href="#metrics">الأرقام اللي بتابعها</a>
+      <a href="#process">طريقة الشغل</a>
+      <a href="#faq">أسئلة شائعة</a>
+    </nav>
+    <a class="btn" href="#contact">كلمني</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="role"><i></i>ميديا باير</span>
+      <h1><span>حجازي</span></h1>
+      <p class="lead">بدير ميزانية إعلاناتك على ميتا وجوجل وتيك توك وسناب شات، وبحوّل كل جنيه تصرفه لعميل أو مبيعة، وبقيس النتيجة بالأرقام مش بالانطباع.</p>
+      <div class="cta-row">
+        <a class="btn" href="#contact">ابدأ حملتك</a>
+        <a class="btn ghost" href="#services">شوف الخدمات</a>
+      </div>
+      <ul class="plats" aria-label="المنصات">
+        <li>Meta Ads</li><li>Google Ads</li><li>TikTok Ads</li><li>Snapchat Ads</li><li>YouTube</li>
+      </ul>
+    </div>
+    <div class="panel" role="img" aria-label="لوحة نتائج توضيحية">
+      <div class="panel-h"><b>لوحة حملة</b><span class="tagx">مثال توضيحي</span></div>
+      <div class="kpis">
+        <div class="kpi"><span>ROAS</span><b>4.2x</b></div>
+        <div class="kpi"><span>CPA</span><b>$6.4</b></div>
+        <div class="kpi"><span>CTR</span><b>2.8%</b></div>
+      </div>
+      <div class="chart" aria-hidden="true">
+        <i style="height:28%"></i><i style="height:34%"></i><i style="height:31%"></i><i style="height:42%"></i><i style="height:48%"></i><i style="height:45%"></i><i style="height:57%"></i><i style="height:66%"></i><i style="height:72%"></i><i style="height:84%"></i><i style="height:92%"></i>
+      </div>
+      <div class="panel-f"><span>بعد التحسين</span><span>قبل التحسين</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="padding-top:24px">
+  <div class="wrap">
+    <p class="eyebrow">الخدمات</p>
+    <h2 class="sec-title">كل اللي حملتك محتاجاه من الخطة لحد التقرير</h2>
+    <p class="sec-sub">تقدر تاخد الإدارة كاملة، أو تاخد خدمة واحدة زي مراجعة حساب إعلاني شغال عندك.</p>
+    <div class="grid">
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></div>
+        <h3>إعلانات ميتا</h3>
+        <p>حملات فيسبوك وإنستجرام: بناء الجمهور، تجربة الإعلانات، وتوزيع الميزانية على اللي بيجيب نتيجة.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></div>
+        <h3>إعلانات جوجل</h3>
+        <p>إعلانات البحث والشبكة والتسوق ويوتيوب، علشان توصل للعميل وهو بيدور على اللي بتبيعه.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.500v5l4.500-2.500z"/></svg></div>
+        <h3>تيك توك وسناب شات</h3>
+        <p>إعلانات فيديو قصيرة للجمهور الأصغر سناً، مع توجيه لأفكار الفيديو اللي بتشتغل على كل منصة.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+        <h3>خطة الميديا وتوزيع الميزانية</h3>
+        <p>خطة بالمنصات والأهداف والميزانية اليومية والمتوقع من كل قناة، قبل ما تصرف أول جنيه.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>التتبع والبيكسل</h3>
+        <p>إعداد البيكسل وAPI التحويلات وتتبع الأحداث، علشان الأرقام تبقى صح والإعلان يتعلم من المبيعات الحقيقية.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3-6.200"/><path d="M20 4v4h-4"/></svg></div>
+        <h3>إعادة الاستهداف</h3>
+        <p>حملات للي زار موقعك أو فتح رسالتك ومشترّاش، وغالباً أرخص تكلفة تحويل في الحساب.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg></div>
+        <h3>تقارير الأداء</h3>
+        <p>تقرير واضح بالصرف والنتائج وقرارات الأسبوع الجاي، بدون مصطلحات تحتاج مترجم.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M12 12l9-4M12 12v9M12 12L3 8"/></svg></div>
+        <h3>مراجعة حساب إعلاني</h3>
+        <p>لو عندك حساب شغال ومش مبسوط من نتيجته، براجعه وبقولك فين الصرف الضايع وإيه اللي يتغير.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="metrics" class="dark">
+  <div class="wrap">
+    <p class="eyebrow">الأرقام اللي بتابعها</p>
+    <h2 class="sec-title">بحكم على الحملة بالأرقام دي</h2>
+    <p class="sec-sub">كل رقم ليه معنى، وبتشوفه في التقرير مع توصية واضحة.</p>
+    <div class="metrics">
+      <div class="met"><b>ROAS</b><h3>عائد الإنفاق الإعلاني</h3><p>كل جنيه صرفته رجّع كام جنيه مبيعات.</p></div>
+      <div class="met"><b>CPA</b><h3>تكلفة العميل أو الطلب</h3><p>بتدفع كام علشان تجيب عملية واحدة.</p></div>
+      <div class="met"><b>CTR</b><h3>نسبة النقر</h3><p>كام واحد من اللي شاف الإعلان ضغط عليه.</p></div>
+      <div class="met"><b>CPM</b><h3>تكلفة الألف ظهور</h3><p>بتقيس غلاء الجمهور اللي بتستهدفه.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <p class="eyebrow">طريقة الشغل</p>
+    <h2 class="sec-title">من أول مكالمة لحد ما الحملة تكبر</h2>
+    <div class="steps">
+      <div class="step"><h3>فهم النشاط</h3><p>منتجك وسعره وعميلك وهامش الربح، وإيه الرقم اللي يعتبر نجاح بالنسبة لك.</p></div>
+      <div class="step"><h3>الخطة والتتبع</h3><p>اختيار المنصات وتوزيع الميزانية، وتظبيط التتبع قبل ما الإعلانات تشتغل.</p></div>
+      <div class="step"><h3>الإطلاق والتجربة</h3><p>إطلاق أكتر من فكرة وجمهور بميزانية صغيرة، ومعرفة اللي بيجيب نتيجة.</p></div>
+      <div class="step"><h3>التحسين والتوسع</h3><p>إيقاف الضعيف وزيادة الميزانية على الناجح، وتقرير بالنتائج بشكل منتظم.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">أسئلة شائعة</p>
+    <h2 class="sec-title">قبل ما نبدأ</h2>
+    <div class="faq">
+      <details><summary>الميزانية الإعلانية بتتدفع لمين؟</summary><p>الميزانية بتتدفع مباشرة للمنصة من حسابك الإعلاني، وأتعاب الإدارة حاجة منفصلة نتفق عليها قبل البداية.</p></details>
+      <details><summary>أبدأ بكام ميزانية؟</summary><p>يعتمد على المنتج والمنافسة والمنصة. بنحدد رقم مبدئي للتجربة بعد ما نشوف نشاطك، وبنزوده لما نلاقي إعلانات بتنجح.</p></details>
+      <details><summary>بتضمن مبيعات معينة؟</summary><p>مفيش حد يضمن رقم مبيعات ثابت، لأن النتيجة بتتأثر بالمنتج والسعر والموقع. اللي بلتزم بيه هو خطة واضحة وتتبع دقيق وتحسين مستمر وتقارير صريحة.</p></details>
+      <details><summary>بعد قد إيه أشوف نتيجة؟</summary><p>أول أسبوعين غالباً للتجربة والتعلم، وبعدها بتبدأ تظهر صورة واضحة عن الإعلانات والجمهور اللي بيشتغلوا.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="dark contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>عايز تبدأ حملتك؟</h2>
+      <p class="lead">ابعتلي نبذة عن نشاطك والميزانية اللي في بالك، وهرد عليك بخطة مبدئية.</p>
+      <p class="info">التواصل عن طريق واتساب.</p>
+    </div>
+    <form id="lead" novalidate>
+      <label for="f-name">الاسم
+        <input id="f-name" name="name" autocomplete="name" required>
+      </label>
+      <label for="f-brand">اسم النشاط
+        <input id="f-brand" name="brand">
+      </label>
+      <label for="f-need">محتاج إيه؟
+        <select id="f-need" name="need">
+          <option>إعلانات ميتا</option>
+          <option>إعلانات جوجل</option>
+          <option>تيك توك وسناب شات</option>
+          <option>خطة ميديا وميزانية</option>
+          <option>إعداد التتبع والبيكسل</option>
+          <option>مراجعة حساب إعلاني</option>
+          <option>مش متأكد، عايز استشارة</option>
+        </select>
+      </label>
+      <label for="f-budget">الميزانية الشهرية التقريبية
+        <input id="f-budget" name="budget" placeholder="مثال: 20,000 جنيه">
+      </label>
+      <button class="btn" type="submit">جهّز رسالة واتساب</button>
+      <p class="result" id="result" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>حجازي، ميديا باير © 2026</span>
+    <span>إعلانات بتتقاس بالأرقام.</span>
+  </div>
+</footer>
+</div>
+
+<script>
+(function(){
+  var PHONE = ""; /* رقم واتساب حجازي بصيغة دولية بدون + ، مثال: 201012345678 */
+  var form = document.getElementById("lead");
+  var result = document.getElementById("result");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("f-name").value.trim();
+    if(!name){ result.textContent = "اكتب اسمك الأول عشان أعرف أكلمك."; result.className = "result on"; return; }
+    var brand = document.getElementById("f-brand").value.trim();
+    var need = document.getElementById("f-need").value;
+    var budget = document.getElementById("f-budget").value.trim();
+    var text = "أهلاً أستاذ حجازي، أنا " + name + (brand ? " من " + brand : "") + ".\nمحتاج: " + need + (budget ? "\nالميزانية: " + budget : "");
+    if(!PHONE){ result.textContent = "رقم واتساب لسه مش مضاف في الموقع."; result.className = "result on"; return; }
+    var url = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(text);
+    result.innerHTML = "الرسالة جاهزة. <a href=\"" + url + "\" target=\"_blank\" rel=\"noopener\">افتح واتساب وابعتها</a>";
+    result.className = "result on";
+  });
+})();
+</script>
+
+</body></html>
